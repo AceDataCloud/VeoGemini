@@ -1,0 +1,47 @@
+{
+  "extension": "veo-by-ace-data-cloud",
+  "slug": "veo",
+  "endpoint": "https://veo.mcp.acedata.cloud/mcp",
+  "env_var": "ACEDATACLOUD_VEO_TOKEN",
+  "reference": "veo_list_models",
+  "lookup": "veo_get_task",
+  "source": "https://github.com/AceDataCloud/VeoMCP/tree/b4d5064682ef2686df390f477185ccc146b9b2aa",
+  "tool_parameters": {
+    "veo_list_models": [],
+    "veo_get_prompt_guide": [],
+    "veo_text_to_video": [
+      "prompt",
+      "model",
+      "aspect_ratio",
+      "translation",
+      "resolution",
+      "callback_url"
+    ],
+    "veo_image_to_video": [
+      "prompt",
+      "image_urls",
+      "model",
+      "aspect_ratio",
+      "translation",
+      "resolution",
+      "callback_url"
+    ],
+    "veo_get_task": [
+      "task_id",
+      "trace_id"
+    ],
+    "veo_get_tasks_batch": [
+      "task_ids",
+      "trace_ids",
+      "offset",
+      "limit",
+      "type",
+      "created_at_min",
+      "created_at_max"
+    ]
+  },
+  "artwork": {
+    "source": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/original_images/nav__dm__veo__large.svg",
+    "sha256": "1b97f15e0352d93042f81fac88c310b49d48c027f9fe135297c33423758a571f"
+  }
+}
