@@ -1,5 +1,7 @@
 # Veo by Ace Data Cloud for Gemini CLI
 
+New installations use `gemini extensions install https://github.com/AceDataCloud/VeoMCP`. On an existing installation, run `gemini extensions update veo-by-ace-data-cloud`, accept the migration release and check for updates again to switch sources. The extension and credential setting names are preserved. For installations pinned to an old tag, install from the new repository URL.
+
 ![Veo](assets/icon.png)
 
 Create a Veo video from text or reference frames, then retrieve the original task. Ace Data Cloud maintains this independent integration for Gemini CLI.

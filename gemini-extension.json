@@ -1,6 +1,6 @@
 {
   "name": "veo-by-ace-data-cloud",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Create a Veo video from text or reference frames, then retrieve the original task. Independent integration by Ace Data Cloud.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
@@ -26,5 +26,6 @@
       "envVar": "ACEDATACLOUD_VEO_TOKEN",
       "sensitive": true
     }
-  ]
+  ],
+  "migratedTo": "https://github.com/AceDataCloud/VeoMCP"
 }
